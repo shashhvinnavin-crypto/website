@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            My food menu
+        </title>
+        <style>
+            body{
+                font-family: Arial, Helvetica, sans-serif;
+                background-color: brown;
+                padding: 30px;
+                text-align: center;
+
+            }
+            h1{
+                color: aliceblue;
+
+            }
+            h1 + p{
+                background-color: beige;
+                color: #bf360c;
+                padding: 10px;
+                border-radius: 15px;
+                display:inline-block
+            }
+            ul{
+                padding: 0;
+                margin-top: 20px;
+
+            }
+            ul > li{
+                font-size: 16px;
+                font-weight: bold;
+                color: darkgray;
+                padding: 8px;
+                margin: 6px auto;
+                background: #bf360c;
+                border-radius: 6px;
+                width: 280px;
+                list-style: none;
+            }
+            ul li:nth-child(3){
+                background-color: yellow;
+                color: #bf360c;
+            }
+            .desc::first-letter{
+                font-size: 50px;
+                color: bisque;
+            }
+            .desc{
+                color: grey;
+                font-size: 18px;
+                text-align: center;
+                margin-top: 18px ;
+
+            }
+            a{
+                padding: 16px;
+                color: antiquewhite;
+                border: 2px solid antiquewhite;
+                border-radius: 8px;
+                font-size: 18px;
+                text-decoration: none;
+                margin: 15px 20px;
+            }
+            a:hover{
+                background-color: beige;
+                color: #bf360c;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>
+            My food menu
+        </h1>
+        <p>
+            Pick your favourite dish and dig in
+        </p>
+        <ul>
+            <li>
+                pizza
+            </li>
+            <li>
+                burger
+            </li>
+            <li>
+                tacos-chef's special
+            </li>
+            <li>
+                noodles
+            </li>
+            <li>
+                ice cream
+            </li>
+        </ul>
+        <p class="desc">
+            Every dish on this menu is made with love and loads of flavours
+        </p>
+        <div class="links">
+            <a href="#">
+                order now
+            </a>
+            <a href="#">
+                see more
+            </a>
+        </div>
+    </body>
+</html>
