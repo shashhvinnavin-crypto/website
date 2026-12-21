@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <div class="container">
+        <h1>
+            My favourite person
+        </h1>
+        <div class="card shadow-sm mb-3">
+            <div class="card-body">
+                <h5 class="card-title">
+                    Contact details
+                </h5>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item">
+                        <span class="card-label">
+                            name
+                        </span>
+                        <strong id="name">
+
+                        </strong>
+                    </li>
+                    <li class="list-group-item">
+                        <span class="card-label">
+                            phone number
+                        </span>
+                        <strong id="phone-number">
+
+                        </strong>
+                    </li>
+                    <li class="list-group-item">
+                        <span class="card-label">
+                            school name
+                        </span>
+                        <strong id="school-name">
+
+                        </strong>
+                    </li>
+                    <li class="list-group-item">
+                        <span class="card-label">
+                            City
+                        </span>
+                        <strong id="City">
+
+                        </strong>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="card shadow-sm mb-3" style="max-width:400px;">
+            <div class="card-body">
+                <h6>
+                    JavaScript Object used
+                </h6>
+                <pre id="code-display">
+
+                    </pre>
+            </div>
+        </div>
+    </div>
+    <script>
+        var mycontacts = {
+            name: "Jack",
+            school: "Secondary school",
+            City: "Bangalore",
+            phone: "1238237323"
+        }
+        var a = document.getElementById("name");
+        var b = document.getElementById("school-name");
+        a.textContent = mycontacts.name;
+        b.textContent = mycontacts.school;
+        var c = document.getElementById("City");
+        var d = document.getElementById("phone-number");
+        c.textContent = mycontacts["City"]
+        d.textContent = mycontacts["phone"]
+        var codeEl = document.getElementById("code-display");
+
+        codeEl.textContent =
+
+            'var mycontacts = {\n' +
+
+            ' name: "' + mycontacts.name + '",\n' +
+
+            ' phone-number: "' + mycontacts.phone + '",\n' +
+
+            ' school-name: "' + mycontacts["school"] + '",\n' +
+
+            ' City: "' + mycontacts["City"] + '"\n' +
+
+            '};'
+    </script>
+</body>
+
+</html>
