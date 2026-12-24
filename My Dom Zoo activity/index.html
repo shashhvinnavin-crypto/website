@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+        My Dom Zoo activity
+        </title>
+    </head>
+    <body>
+        <h1>
+            My dom Zoo activity
+        </h1>
+        <p>
+            It is about Dom
+        </p>
+        <div id="Zoo">
+          <div class="Zone">
+            Zone 1
+            <span id="Zone1"></span>
+          </div>
+          <div class="Zone">
+            Zone 2
+            <span id="Zone2"></span>
+          </div>
+          <div class="Zone">
+            Zone 3
+            <span id="Zone3"></span>
+          </div>
+          <div class="Zone">
+            total
+            <span id="total"></span>
+          </div>
+        </div>
+        <button onclick="openzoo()">open the zoo</button>
+        <p id="zoostatus">
+
+        </p>
+        <script>
+            function openzoo(){
+            document.getElementById("Zone1").innerHTML="Tiger"
+            document.getElementById("Zone2").innerHTML="Lion"
+            document.getElementById("Zone3").innerHTML="Monkey"
+            document.getElementById("total").innerHTML="3"
+            document.getElementById("Zoo").style.backgroundColor="lightgreen"
+            document.getElementById("zoostatus").innerHTML=document.title + "is now open"
+            }
+        </script>
+    </body>
+</html>
