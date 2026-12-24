@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+          Object data structure and array
+        </title>
+    </head>
+    <body>
+        <h1>
+        Oject data structure and favourite colours   
+        </h1>
+        <p id="firstid">
+
+        </p>
+        <p id="secondid">
+
+        </p>
+        <p id="thirdid">
+
+        </p>
+        <p id="fourthid">
+
+        </p>
+        <script>
+            var favouritecolours=["Pink","Blue","Orange","Yellow"]
+            document.getElementById("firstid").innerHTML=favouritecolours.join("$")
+            document.getElementById("secondid").innerHTML=favouritecolours
+            favouritecolours.pop();
+            document.getElementById("thirdid").innerHTML=favouritecolours
+            document.getElementById("fourthid").innerHTML=favouritecolours[2]
+        </script>
