@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+        The animals
+        </title>
+    </head>
+    <body>
+        <h1>
+            My digital zoo manager
+        </h1>
+        <div id="Zoo">
+          <div class="Zone">
+            Hungry Tiger
+            <span id="Zone1"></span>
+          </div>
+          <div class="Zone">
+            Hungrry lion
+            <span id="Zone2"></span>
+          </div>
+          <div class="Zone">
+            hungry monkey
+            <span id="Zone3"></span>
+          </div>
+          <div class="Zone">
+            everyone is hungry
+            <span id="total"></span>
+          </div>
+        </div>
+        <button onclick="openzoo()">feed the animals</button>
+        <p id="zoostatus">
+
+        </p>
+        <script>
+            function openzoo(){
+            document.getElementById("Zone1").innerHTML="full Tiger"
+            document.getElementById("Zone2").innerHTML=" full Lion"
+            document.getElementById("Zone3").innerHTML=" full Monkey"
+            document.getElementById("total").innerHTML="Everyone is fulll"
+            document.getElementById("Zoo").style.backgroundColor="blue"
+            document.getElementById("zoostatus").innerHTML=document.title + "are now happy"
+            }
+        </script>
+    </body>
+</html>
