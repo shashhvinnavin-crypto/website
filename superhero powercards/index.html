@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>superhero powercards</title>
+
+    <style>
+        body {
+
+            font-family: Arial;
+
+            background: #f0f4ff;
+
+            padding: 30px;
+
+            text-align: center;
+
+        }
+
+        h1 {
+            color: #ff5a43;
+        }
+
+        p {
+            color: #555;
+        }
+
+        .cards {
+
+            display: flex;
+
+            justify-content: center;
+
+            gap: 20px;
+
+            margin-top: 25px;
+
+        }
+
+        .card {
+
+            background: white;
+
+            border: 3px solid #ff5a43;
+
+            border-radius: 12px;
+
+            padding: 20px;
+
+            width: 200px;
+
+        }
+
+        .planet-name {
+
+            font-size: 22px;
+
+            font-weight: bold;
+
+            color: #333;
+
+        }
+
+        .planet-fact {
+            color: #666;
+            margin-top: 10px;
+            font-size: 14px;
+        }
+
+        button {
+
+            background: #ff5a43;
+
+            color: white;
+
+            border: none;
+
+            padding: 12px 28px;
+
+            border-radius: 8px;
+
+            cursor: pointer;
+
+            font-size: 16px;
+
+            margin-top: 10px;
+
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1>superhero powercards</h1>
+
+    <button onclick="showsuperheroes()">Show showsuperheroes!</button>
+
+    <div class="cards">
+
+        <div id="card1"></div>
+
+        <div id="card2"></div>
+
+        <div id="card3"></div>
+
+    </div>
+    <script>
+        class superhero {
+            constructor(name, fact) {
+                this.name = name;
+                this.fact = fact;
+            }
+            describe() {
+                return this.name + " : " + this.fact
+            }
+        }
+        function showsuperheroes() {
+            let s1 = new superhero("hulk", "it is strong");
+            let s2 = new superhero("batman", "it can fly");
+            let s3 = new superhero("superman", "it is tough");
+            document.getElementById("card1").innerHTML =
+
+                "<div class='card'><div class='s-name'>" + s1.name + "</div>" +
+
+                "<div class='planet-fact'>" + s1.describe() + "</div></div>";
+
+            document.getElementById("card2").innerHTML =
+
+                "<div class='card'><div class='s-name'>" + s2.name + "</div>" +
+
+                "<div class='planet-fact'>" + s2.describe() + "</div></div>";
+
+            document.getElementById("card3").innerHTML =
+
+                "<div class='card'><div class='s-name'>" + s3.name + "</div>" +
+
+                "<div class='planet-fact'>" + s3.describe() + "</div></div>";
+        }
+
+    </script>
+
+</body>
+
+</html>
